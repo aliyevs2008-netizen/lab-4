@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Tapşırıqlar</title>
+    <style>
+        
+        body {
+            background-color: yellow;
+      
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px;
+            font-family: sans-serif;
+        }
+
+      
+        .red-box {
+            background-color: red;
+            width: 400px;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .blue-container {
+            display: flex;
+            gap: 10px; 
+        }
+
+        .blue-square {
+            background-color: blue;
+            width: 60px;
+            height: 60px;
+         
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: black; 
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+       
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 15px 0 5px;
+            font-size: 18px;
+        }
+
+        .card .price {
+            color: green;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Tapşırıq 2 hissəsi -->
+    <div class="red-box">
+        <div class="blue-container">
+            <div class="blue-square">1</div>
+            <div class="blue-square">2</div>
+            <div class="blue-square">3</div>
+            <div class="blue-square">4</div>
+        </div>
+    </div>
+
+    <!-- Tapşırıq 3 hissəsi -->
+    <div class="card">
+    <img src="https://www.hemfrance.com/28765-large_default/iphone-13-61-128-gb-4-gb-ram-blue.jpg" alt="iPhone 13"> 
+    <h3>iPhone 13</h3>
+    <p class="price">1200 AZN</p>
+</div>
+
+</div>
+</body>
+</html>
